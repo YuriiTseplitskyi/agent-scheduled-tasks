@@ -24,4 +24,8 @@ It follows [SETUP.md](SETUP.md). What works in which agent and what was tested: 
 
 Your own recipe: [TEMPLATE.md](skills/scheduled-tasks/recipes/TEMPLATE.md).
 
-The manager chat these results can be delivered to is a separate repository, `agent-chat-manager`. It is not required.
+The manager chat these results can be delivered to is a separate repository, [agent-chat-manager](https://github.com/YuriiTseplitskyi/agent-chat-manager). It is not required.
+
+## Licence
+
+[MIT](LICENSE)

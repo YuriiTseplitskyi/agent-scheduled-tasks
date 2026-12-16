@@ -1,5 +1,6 @@
 {
   "name": "agent-scheduled-tasks",
   "version": "0.1.0",
-  "description": "Recipes for recurring agent tasks: meeting preparation, morning brief, weekly setup audit, time tracking."
+  "description": "Recipes for recurring agent tasks: meeting preparation, morning brief, weekly setup audit, time tracking.",
+  "license": "MIT"
 }

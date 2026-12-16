@@ -1,0 +1,11 @@
+{
+  "name": "agent-scheduled-tasks",
+  "owner": { "name": "agent-scheduled-tasks" },
+  "plugins": [
+    {
+      "name": "agent-scheduled-tasks",
+      "source": "./",
+      "description": "Recipes for recurring agent tasks."
+    }
+  ]
+}

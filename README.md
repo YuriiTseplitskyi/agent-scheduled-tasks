@@ -16,7 +16,7 @@ Every recipe skips a late run, reads without changing anything, and says what it
 
 Give your agent the link to this repository and say one of:
 
-> Set this up for me.
+> Set this up for me, for this project only.
 
 > Create the morning brief from this repository for me.
 

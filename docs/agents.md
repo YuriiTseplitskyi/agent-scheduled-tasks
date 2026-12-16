@@ -30,7 +30,7 @@ schtasks /Create /TN daily-prep /SC WEEKLY /D MON,THU /ST 14:55 /TR "C:\path\to\
 
 | Test | Claude Code 2.1.333 | Codex CLI 0.167.0-alpha |
 |---|---|---|
-| Empty folder, only the repository's path given: skill copied, check passed | pass, after the wording "this project" was fixed (first run copied into the repository itself) | pass |
+| Empty folder, only the repository given: skill copied, check passed | pass (Git link) | pass (local path) |
 | New session writes a complete task prompt from a recipe and names the right scheduler | pass (daily preparation) | pass (time tracking) |
 | Plugin install into an empty configuration folder | pass | not applicable |
 

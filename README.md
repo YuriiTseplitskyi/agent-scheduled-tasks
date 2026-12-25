@@ -26,6 +26,14 @@ Your own recipe: [TEMPLATE.md](skills/scheduled-tasks/recipes/TEMPLATE.md).
 
 The manager chat these results can be delivered to is a separate repository, [agent-chat-manager](https://github.com/YuriiTseplitskyi/agent-chat-manager). It is not required.
 
+## Test
+
+Python 3.10+, no packages to install:
+
+```
+python -m unittest discover tests
+```
+
 ## Licence
 
 [MIT](LICENSE)
